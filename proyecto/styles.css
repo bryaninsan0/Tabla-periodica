@@ -1,0 +1,130 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #60a5fa;
+  font-size: 2.8rem;
+}
+
+.search-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#search {
+  width: 90%;
+  max-width: 600px;
+  padding: 15px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 50px;
+  background: #334155;
+  color: white;
+}
+
+.filters {
+  text-align: center;
+  margin: 15px 0 25px 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 25px;
+  background: #334155;
+  color: white;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.filter-btn:hover { background: #475569; }
+.filter-btn.active { background: #60a5fa; color: #0f172a; font-weight: bold; }
+
+.periodic-table {
+  display: grid;
+  grid-template-columns: repeat(18, 60px);
+  gap: 6px;
+  max-width: 1400px;
+  margin: 0 auto;
+  background: #1e2937;
+  padding: 25px;
+  border-radius: 16px;
+}
+
+.element {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  color: #111827;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+}
+
+.element:hover {
+  transform: scale(1.22);
+  z-index: 10;
+}
+
+.atomic-number { position: absolute; top: 4px; left: 6px; font-size: 9px; }
+.symbol { font-size: 21px; font-weight: bold; }
+.name { font-size: 8.5px; margin-top: 2px; }
+
+/* Colores por categoría */
+.alkali { background: #FF5252; }
+.alkaline { background: #FF9800; }
+.transition { background: #42A5F5; }
+.post-transition { background: #9C27B0; }
+.metalloid { background: #4CAF50; }
+.nonmetal { background: #FFEB3B; }
+.halogen { background: #E91E63; }
+.noble-gas { background: #00BCD4; }
+.lanthanide { background: #9575CD; }
+.actinide { background: #F06292; }
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.9);
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #1e2937;
+  padding: 30px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.8);
+}
+
+.close {
+  float: right;
+  font-size: 32px;
+  cursor: pointer;
+  color: #94a3b8;
+}

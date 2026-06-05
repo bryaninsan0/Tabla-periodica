@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tabla Periódica Interactiva</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Tabla Periódica Interactiva</h1>
+
+  <div class="search-container">
+    <input type="text" id="search" placeholder="Buscar por nombre, símbolo o número atómico...">
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-category="all">Todos</button>
+    <button class="filter-btn" data-category="alkali">Alcalinos</button>
+    <button class="filter-btn" data-category="alkaline">Alcalinotérreos</button>
+    <button class="filter-btn" data-category="transition">Transición</button>
+    <button class="filter-btn" data-category="post-transition">Post-transición</button>
+    <button class="filter-btn" data-category="metalloid">Metaloides</button>
+    <button class="filter-btn" data-category="nonmetal">No metales</button>
+    <button class="filter-btn" data-category="halogen">Halógenos</button>
+    <button class="filter-btn" data-category="noble-gas">Gases Nobles</button>
+    <button class="filter-btn" data-category="lanthanide">Lantánidos</button>
+    <button class="filter-btn" data-category="actinide">Actínidos</button>
+  </div>
+
+  <div class="periodic-table" id="table"></div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">×</span>
+      <h2 id="modal-symbol"></h2>
+      <h3 id="modal-name"></h3>
+      <p id="modal-number"></p>
+      <p id="modal-mass"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
